@@ -19,7 +19,7 @@ Built with React, Vite, and TypeScript. Data-driven — all commands are split i
 
 ## Categories
 
-The 75 commands are organized into 11 categories:
+The 70 commands are organized into 11 categories:
 
 | Category           | Commands | Description                                             |
 | ------------------ | -------- | ------------------------------------------------------- |
@@ -33,7 +33,7 @@ The 75 commands are organized into 11 categories:
 | 🔌 MCP             | 2        | MCP and LSP server management                           |
 | 🧠 Memory          | 6        | Sessions, context, compaction, sharing                  |
 | 📝 Instructions    | 4        | Custom instructions, skills, plugins dashboard          |
-| 🔧 Troubleshooting | 7        | Diagnostics, restart, remote control, exit, diagnose    |
+| 🔧 Troubleshooting | 2        | Exit or quit the session                                |
 
 ## Tech stack
 

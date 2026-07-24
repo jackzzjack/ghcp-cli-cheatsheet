@@ -638,36 +638,6 @@
       "responseWait": 6
     },
     {
-      "id": "collect-debug-logs",
-      "category": "troubleshooting",
-      "description": "Collect debug logs",
-      "command": "/collect-debug-logs",
-      "responseWait": 10
-    },
-    {
-      "id": "diagnose",
-      "category": "troubleshooting",
-      "description": "Analyze session logs for errors and anomalies",
-      "command": "/diagnose",
-      "responseWait": 10
-    },
-    {
-      "id": "diagnosis",
-      "category": "troubleshooting",
-      "description": "Send a prompt then run diagnostic checks",
-      "steps": [
-        { "type": "what is the latest LTS version of Node.js?" },
-        { "wait": 3 },
-        { "key": "Enter" },
-        { "wait": 12 },
-        { "type": "/diagnosis" },
-        { "wait": 3 },
-        { "key": "Enter" },
-        { "wait": 15 }
-      ]
-    },
-
-    {
       "id": "autopilot",
       "category": "agents",
       "description": "Set a focused autopilot objective for the session",
@@ -687,20 +657,6 @@
       "description": "Quit the session cleanly",
       "command": "/quit",
       "responseWait": 6
-    },
-    {
-      "id": "remote",
-      "category": "troubleshooting",
-      "description": "Enable remote steering",
-      "command": "/remote on",
-      "responseWait": 6
-    },
-    {
-      "id": "restart",
-      "category": "troubleshooting",
-      "description": "Restart the CLI process",
-      "command": "/restart",
-      "responseWait": 10
     }
   ]
 }
