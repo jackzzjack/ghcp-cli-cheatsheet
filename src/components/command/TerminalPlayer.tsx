@@ -28,13 +28,13 @@ export function TerminalPlayer({ demo, commandTitle }: Props) {
   const handleOpenLightbox = (e: MouseEvent) => { e.stopPropagation(); setLightboxOpen(true); };
   const handleCloseLightbox = (e: MouseEvent) => { e.stopPropagation(); setLightboxOpen(false); };
 
-  function ActionButton() {
+  const renderActionButton = () => {
     return playing
       ? <button className="terminal-action-btn" onClick={handleStop}>■ Stop</button>
       : <button className="terminal-action-btn" onClick={handlePlay}>▶ Play</button>;
-  }
+  };
 
-  function GifBody({ fullscreen = false }: { fullscreen?: boolean }) {
+  const renderGifBody = (fullscreen = false) => {
     if (imgError) {
       return (
         <span className="terminal-play-hint">
@@ -60,7 +60,7 @@ export function TerminalPlayer({ demo, commandTitle }: Props) {
         onError={() => setImgError(true)}
       />
     );
-  }
+  };
 
   return (
     <div className="terminal-section">
@@ -77,14 +77,14 @@ export function TerminalPlayer({ demo, commandTitle }: Props) {
           </div>
           <span className="terminal-title">{commandTitle}</span>
           <div className="terminal-header-actions">
-            {!imgError && <ActionButton />}
+            {!imgError && renderActionButton()}
             {!imgError && (
               <button className="terminal-action-btn" onClick={handleOpenLightbox} title="Maximize" aria-label="Maximize">⛶</button>
             )}
           </div>
         </div>
         <div className="terminal-body terminal-body--gif">
-          <GifBody />
+          {renderGifBody()}
         </div>
       </div>
 
@@ -107,12 +107,12 @@ export function TerminalPlayer({ demo, commandTitle }: Props) {
               </div>
               <span className="terminal-title">{commandTitle}</span>
               <div className="terminal-header-actions">
-                {!imgError && <ActionButton />}
+                {!imgError && renderActionButton()}
                 <button className="terminal-action-btn" onClick={handleCloseLightbox} aria-label="Close">✕ Close</button>
               </div>
             </div>
             <div className="terminal-body terminal-body--gif">
-              <GifBody fullscreen />
+              {renderGifBody(true)}
             </div>
           </div>
         </div>,
