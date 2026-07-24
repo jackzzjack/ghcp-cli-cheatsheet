@@ -1,43 +1,5 @@
 [
   {
-    "id": "collect-debug-logs",
-    "title": "/collect-debug-logs",
-    "syntax": "/collect-debug-logs",
-    "description": "Collect debug logs and diagnostic information from the current session and save them to a file. Use when submitting a bug report.",
-    "analogy": "Like clicking 'Export logs' in a crashed app — bundles everything the support team needs into one file.",
-    "examples": [
-      "/collect-debug-logs  # save debug logs for the current session",
-      "/feedback  # then attach the log file when filing a bug"
-    ],
-    "category": "troubleshooting",
-    "terminalDemo": "images/troubleshooting/collect-debug-logs.gif"
-  },
-  {
-    "id": "diagnose",
-    "title": "/diagnose",
-    "syntax": "/diagnose",
-    "description": "Analyze session logs to help identify errors, unexpected behavior, or performance issues from the current session.",
-    "analogy": "Like opening a black-box recorder after an incident — surfaces what the CLI actually did so you can pinpoint what went wrong.",
-    "examples": [
-      "/diagnose  # analyze session logs for errors and anomalies"
-    ],
-    "category": "troubleshooting",
-    "terminalDemo": "images/troubleshooting/diagnose.gif"
-  },
-  {
-    "id": "diagnosis",
-    "title": "/diagnosis",
-    "syntax": "/diagnosis",
-    "description": "Run a set of diagnostic checks on the Copilot CLI environment — verifies authentication, connectivity, model availability, and configuration.",
-    "analogy": "Like running a system health check — one command tells you exactly what is working and what isn't.",
-    "examples": [
-      "/diagnosis  # run all diagnostic checks",
-      "/restart  # try this first if /diagnosis reports issues"
-    ],
-    "category": "troubleshooting",
-    "terminalDemo": "images/troubleshooting/diagnosis.gif"
-  },
-  {
     "id": "exit",
     "title": "/exit",
     "syntax": "/exit",
@@ -62,31 +24,5 @@
     "category": "troubleshooting",
     "note": "See also: /exit — a separate alias command that does the same thing.",
     "terminalDemo": "images/troubleshooting/quit.gif"
-  },
-  {
-    "id": "remote",
-    "title": "/remote",
-    "syntax": "/remote [on|off]",
-    "description": "Show remote control status (no argument), enable remote steering from another device (on), or end the remote connection (off).",
-    "analogy": "Like a screenshare with remote control — a trusted collaborator can drive your Copilot session for pair programming.",
-    "examples": [
-      "/remote  # show current remote control status",
-      "/remote on  # enable remote steering from another device",
-      "/remote off  # end the remote connection"
-    ],
-    "category": "troubleshooting",
-    "terminalDemo": "images/troubleshooting/remote.gif"
-  },
-  {
-    "id": "restart",
-    "title": "/restart",
-    "syntax": "/restart",
-    "description": "Restart the Copilot CLI process while preserving the current session. Use when the session is unresponsive or behaving unexpectedly.",
-    "analogy": "Like restarting your browser without losing your tabs — the process reloads fresh but your session state is preserved.",
-    "examples": [
-      "/restart  # restart the CLI, preserving the current session"
-    ],
-    "category": "troubleshooting",
-    "terminalDemo": "images/troubleshooting/restart.gif"
   }
 ]

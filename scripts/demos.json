@@ -227,6 +227,13 @@
       "responseWait": 6
     },
     {
+      "id": "refine",
+      "category": "chat",
+      "description": "Refine a rough prompt into a clear, well-structured one",
+      "command": "/refine so basically i want like a button that does the thing with the files maybe sort them",
+      "responseWait": 20
+    },
+    {
       "id": "after",
       "category": "chat",
       "description": "Schedule a one-off delayed prompt",
@@ -313,8 +320,15 @@
     {
       "id": "worktree",
       "category": "code",
-      "description": "Create a new git worktree and switch into it",
+      "description": "Create a new git worktree, leaving uncommitted changes in the current session",
       "command": "/worktree",
+      "responseWait": 10
+    },
+    {
+      "id": "move",
+      "category": "code",
+      "description": "Create a new git worktree and carry uncommitted changes into it",
+      "command": "/move fix the login redirect",
       "responseWait": 10
     },
     {
@@ -506,6 +520,13 @@
       "responseWait": 6
     },
     {
+      "id": "plugins",
+      "category": "instructions",
+      "description": "Open the plugins dashboard",
+      "command": "/plugins",
+      "responseWait": 6
+    },
+    {
       "id": "plugin",
       "category": "instructions",
       "description": "List installed plugins",
@@ -617,36 +638,6 @@
       "responseWait": 6
     },
     {
-      "id": "collect-debug-logs",
-      "category": "troubleshooting",
-      "description": "Collect debug logs",
-      "command": "/collect-debug-logs",
-      "responseWait": 10
-    },
-    {
-      "id": "diagnose",
-      "category": "troubleshooting",
-      "description": "Analyze session logs for errors and anomalies",
-      "command": "/diagnose",
-      "responseWait": 10
-    },
-    {
-      "id": "diagnosis",
-      "category": "troubleshooting",
-      "description": "Send a prompt then run diagnostic checks",
-      "steps": [
-        { "type": "what is the latest LTS version of Node.js?" },
-        { "wait": 3 },
-        { "key": "Enter" },
-        { "wait": 12 },
-        { "type": "/diagnosis" },
-        { "wait": 3 },
-        { "key": "Enter" },
-        { "wait": 15 }
-      ]
-    },
-
-    {
       "id": "autopilot",
       "category": "agents",
       "description": "Set a focused autopilot objective for the session",
@@ -666,20 +657,6 @@
       "description": "Quit the session cleanly",
       "command": "/quit",
       "responseWait": 6
-    },
-    {
-      "id": "remote",
-      "category": "troubleshooting",
-      "description": "Enable remote steering",
-      "command": "/remote on",
-      "responseWait": 6
-    },
-    {
-      "id": "restart",
-      "category": "troubleshooting",
-      "description": "Restart the CLI process",
-      "command": "/restart",
-      "responseWait": 10
     }
   ]
 }
