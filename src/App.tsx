@@ -246,6 +246,7 @@ function App() {
 
   useEffect(() => {
     if (!searchQuery.trim()) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setActiveCategory('getting-started');
     } else if (visibleCategories.length > 0) {
       setActiveCategory(visibleCategories[0].id);

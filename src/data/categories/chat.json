@@ -63,6 +63,7 @@
       "/find JWT  # alias for /search"
     ],
     "category": "chat",
+    "note": "Typing ? while the /search bar is open enters it as text instead of opening quick help.",
     "terminalDemo": "images/chat/search.gif"
   },
   {
@@ -91,6 +92,18 @@
     "category": "chat",
     "note": "Requires experimental mode. Run /experimental on to enable.",
     "terminalDemo": "images/chat/every.gif"
+  },
+  {
+    "id": "refine",
+    "title": "/refine",
+    "syntax": "/refine [PROMPT]",
+    "description": "Rewrite a rough, stream-of-consciousness prompt into a clear, well-structured one before sending it.",
+    "analogy": "Like having an editor polish a draft before it goes out — Copilot cleans up your rambling idea into a precise request.",
+    "examples": [
+      "/refine so basically i want like a button that does the thing with the files maybe sort them",
+      "/refine  # prompts you to type your rough idea interactively"
+    ],
+    "category": "chat"
   },
   {
     "id": "after",
